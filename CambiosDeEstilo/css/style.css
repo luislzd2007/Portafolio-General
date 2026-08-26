@@ -1,0 +1,31 @@
+p {
+    color: dodgerblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    background-color: powderblue;
+}
+
+h1 {
+    color: darkgreen;
+}
+
+.destacado {
+    color: red;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#herramientas {
+    border: 2px solid black;
+    padding: 20px;
+}
+
+a {
+    color: blue;
+}
+
+a:hover {
+    color: red;
+}
